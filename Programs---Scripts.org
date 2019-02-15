@@ -1,0 +1,33 @@
+** Introduction
+In AndroidAuto are some programs included, like a Musicplayer and the Brightness- and Loudness controll. These scripts are created with python and can be exchanged with any other custom program. These custom scripts just need to comply the follwoing conventions, choose your programming language of choice.
+
+First of all, your scripts have to run on a linux machine in a terminal. It should not have graphical user interface, because it will be controlled by AndroidAuto's UI.
+
+** Musicplayer
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_music.png]]
+
+- play a song:
+  - terminal input to load a song should be =YOUR_SCRIPT PATH_TO_SONG=
+  - input to play a song should be =play=
+  - output have to be =SONG_LENGTH=
+
+- pause a song:
+  - terminal input should be =pause= 
+  - remember that pause just can be pressed while a song is playing
+
+- stop a song:
+  - terminal input should be =stop=
+  - this will exit the script
+
+
+Example terminal dialogue
+#+BEGIN_QUOTE
+$ python musicplayer song.mp3
+#+END_QUOTE
+#+BEGIN_EXAMPLE
+play
+3:49
+pause
+stop
+#+END_EXAMPLE
+
