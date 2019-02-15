@@ -8,3 +8,19 @@ AndroidAuto is meant to run on top of a linux system, wherefore the functionalit
 
 Next to the possibility of adding your own scripts, the design is nice and easy to use. The overlays appearance is a mixture of racing, sport and material design. 
 
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_music.png]]
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_restore.png]]
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_search.png]]
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_wireless.png]]
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_settings.png]]
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/button_back.png]]
+
+Because of the material design, the usage of AndroidAuto is intuitive and simple so that handling while drive becomes much easier.
+
+** Features
+ - simple and clean design thanks to material design
+ - exchangeable scripts for brightness, loudness and playing music
+ - customizeable hotspot to connect your phone with OpenAuto
+ - still early alpha so many features will follow!
+
+
