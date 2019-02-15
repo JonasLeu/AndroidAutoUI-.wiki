@@ -16,6 +16,8 @@ Next to the possibility of adding your own scripts, the design is nice and easy 
 
 Because of the material design, the usage of AndroidAuto is intuitive and simple so that handling while drive becomes much easier.
 
+
+
 ** Features
  - simple and clean design thanks to material design
  - exchangeable scripts for brightness, loudness and playing music
