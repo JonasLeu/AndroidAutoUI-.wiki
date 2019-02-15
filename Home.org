@@ -1,0 +1,7 @@
+** Welcome to the AndroidAutoUI wiki!
+
+AndroidAuto UI uses the [[https://www.qt.io/developers/][QT4]] libaries and is based on [[https://github.com/f1xpl/openauto][OpenAuto]] by [[https://github.com/f1xpl][f1xpl]]. Its design is inspired by Hyundai i30 N and its functionality is simple.
+
+AndroidAuto is meant to run on top of a linux system, wherefore the functionality behind all programs is script based. Using this system of independent scripts, the programs in AndroidAuto can be changed without compiling the project again. Just with changing the files you can add your custom app of choice but they need to comply a few conventions.
+
+[[https://github.com/JonasLeu/AndroidAutoUI-/blob/master/Assets/ico_n.png]]
