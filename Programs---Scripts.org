@@ -25,8 +25,7 @@ Example terminal dialogue
 $ python musicplayer song.mp3
 #+END_QUOTE
 #+BEGIN_EXAMPLE
-play
-3:49
+play 3:49
 pause
 stop
 #+END_EXAMPLE
